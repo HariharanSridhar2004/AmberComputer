@@ -8,7 +8,7 @@ A unified agentic AI platform for intelligent construction execution — combini
 
 ## Live Application & Demo Access
 
-- **Live Application:** *Pending fresh Vercel production URL (updated immediately after deployment)*
+- **Live Application:** [https://amber-computer.vercel.app](https://amber-computer.vercel.app)
 - **Demo Username:** `ProjectManager` *(or email `coordinator@carebridge.com`)*
 - **Demo Password:** `CoordinatorPass123!`
 
