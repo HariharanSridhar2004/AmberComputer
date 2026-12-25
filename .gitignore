@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Environment & Secrets (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Vercel local metadata
+.vercel/
+
+# Runtime caches, logs, local DBs & backups
+*.db
+*.db-shm
+*.db-wal
+logs/
+*.log
+data/llm_cache/
+data/report_cache/
+data/_backup_checkpoint/
+data/reports/
+data/emails/outbox/*.json
+data/orders/*.json
+
+# Presentations, demo video production & non-runtime submission bundles
+*.pptx
+*.ppt
+demo-video/
+.remotion/
+pitch-deck/
+pitch-deck-*/
+submission/
+devpost_screenshots/
+
+# OS metadata
+.DS_Store
+Thumbs.db
