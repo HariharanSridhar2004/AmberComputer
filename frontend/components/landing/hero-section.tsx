@@ -348,7 +348,7 @@ export function HeroSection() {
             aria-hidden="true"
           />
           <p className="mt-4 text-sm font-medium text-beige/90">
-            Construction procurement intelligence · Kaya AI Track 01
+            Agentic Intelligence for Construction
           </p>
 
           <h1 className="mt-3 font-heading text-[2.45rem] leading-[1.06] font-bold tracking-tight text-white drop-shadow-sm sm:text-[3.45rem] lg:text-[4rem]">

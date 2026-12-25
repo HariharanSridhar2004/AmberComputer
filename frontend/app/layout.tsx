@@ -35,7 +35,7 @@ const ibmPlexMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Amber Computer — Construction Procurement Intelligence",
+  title: "Amber Computer",
   description:
     "A query-driven procurement agent for construction and data center teams. Verifies every source, drafts vendor outreach only for delayed items, and asks before anything irreversible.",
 };

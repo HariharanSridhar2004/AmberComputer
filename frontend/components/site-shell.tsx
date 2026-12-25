@@ -414,7 +414,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                 </p>
               </div>
               <div className="text-xs text-beige/65 sm:text-right space-y-1">
-                <p>Built for the Kaya AI Grand Challenge (Track 01)</p>
+                <p>Agentic Intelligence for Construction</p>
                 <p className="font-mono text-beige/75">Project Alpha · 24MW Data Center · INR (excl. GST)</p>
               </div>
             </div>
